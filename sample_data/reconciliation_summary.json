@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "matched": 2,
+    "mismatches": 1,
+    "unmatched": 2
+  },
+  "matched": [
+    {
+      "txn_id": "TXN-90**",
+      "invoice_id": "#2026-08**",
+      "party": "Ac** Su**** Co.",
+      "bank_date": "2026-12-05",
+      "invoice_date": "2026-12-04",
+      "amount_usd": 583.2
+    },
+    {
+      "txn_id": "TXN-9012",
+      "invoice_id": "#2026-0842",
+      "party": "No******* Lo******* LLC",
+      "bank_date": "2026-12-06",
+      "invoice_date": "2026-12-05",
+      "amount_usd": 1248.4
+    }
+  ],
+  "mismatches": [
+    {
+      "txn_id": "TXN-9013",
+      "invoice_id": "#2026-0843",
+      "party": "Ap** Pa******* Corp",
+      "bank_usd": 875.5,
+      "invoice_usd": 890.5,
+      "delta_usd": -15.0
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "Bank Statement",
+      "ref": "TXN-9014",
+      "party": "Sh***** Merchant Fee",
+      "date": "2026-12-08",
+      "bank_usd": 149.0,
+      "invoice_usd": null,
+      "note": "No matching invoice"
+    },
+    {
+      "source": "Vendor Invoice",
+      "ref": "#2026-0845",
+      "party": "Ha**** Cu**** Print",
+      "date": "2026-12-09",
+      "bank_usd": null,
+      "invoice_usd": 415.75,
+      "note": "Unpaid / Missing bank clearing"
+    }
+  ]
+}
